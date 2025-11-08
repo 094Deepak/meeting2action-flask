@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Meeting → Action Agent</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <h1>Meeting → Action Agent</h1>
+      <p class="sub">Ask me anything. Say “add: Riya to send invoice by Monday”. Paste transcripts too.</p>
+      <div class="tasks">
+        <h2>Task List</h2>
+        <table id="task-table">
+          <thead><tr><th>#</th><th>Responsible</th><th>Task</th><th>ETA</th><th>Status</th></tr></thead>
+          <tbody id="task-body"></tbody>
+        </table>
+        <div class="actions">
+          <button id="btn-csv">⬇ CSV</button>
+          <button id="btn-ics">📅 ICS</button>
+          <button id="btn-clear">🗑 Clear</button>
+        </div>
+      </div>
+    </aside>
+    <main class="chat">
+      <div id="messages" class="messages"></div>
+      <div class="composer">
+        <textarea id="input" placeholder="Type here…  e.g., add: Ajay to prepare social calendar by next Wednesday"></textarea>
+        <button id="send">Send</button>
+      </div>
+    </main>
+  </div>
+  <script src="/static/chat.js"></script>
+</body>
+</html>
